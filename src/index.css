@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #20271f; background: #f6f7f2; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.display { font-family: 'Manrope', sans-serif; }
+.sidebar-link { display:flex; align-items:center; gap:12px; width:100%; padding:10px 12px; border-radius:12px; color:#687166; font-size:13px; font-weight:600; transition:.18s; text-align:left; }
+.sidebar-link:hover { background:#f0f2e9; color:#293728; }
+.sidebar-link.active { background:#e9efdf; color:#425a32; }
+.card { background:#fff; border:1px solid #e9ece4; border-radius:18px; box-shadow:0 2px 10px rgba(35,48,30,.025); }
+.field { width:100%; border:1px solid #e2e6dc; border-radius:10px; padding:10px 12px; background:#fff; color:#263126; outline:none; }
+.field:focus { border-color:#91a77b; box-shadow:0 0 0 3px rgba(145,167,123,.14); }
+.btn-primary { background:#4c633e; color:#fff; border-radius:10px; padding:10px 15px; font-weight:700; font-size:13px; }
+.btn-primary:hover { background:#3d5231; }
+.btn-soft { background:#edf2e7; color:#49613c; border-radius:10px; padding:9px 13px; font-weight:700; font-size:12px; }
+.badge { display:inline-flex; align-items:center; border-radius:99px; padding:4px 9px; font-size:10px; font-weight:700; }
+.table-row:hover { background:#fafbf8; }
+::-webkit-scrollbar { width:8px; height:8px; }
+::-webkit-scrollbar-thumb { background:#d8ded0; border-radius:10px; }
